@@ -1,0 +1,6 @@
+creating simple counter using react which increments or decrements count dynamically on-screen as the user clicks on the button 
+step 1: create React state to store the count value
+step2. Declare JS Functions to increments or decrment the value 
+through setState
+
+step3: add HTML buttons with onClick to jsx code
